@@ -1,25 +1,15 @@
-![Jesús Nava · Desarrollo web · Una página se construye en un navegador](assets/sections/navegador.svg)
+![Jesús Nava · Desarrollo web · Ingeniero en sistemas](assets/profile/inicio.svg)
 
-Soy ingeniero en sistemas y me interesa construir interfaces web claras e interactivas. También desarrollo prototipos que conectan software y hardware.
+Me enfoco en el desarrollo web. También experimento con visión artificial y con formas de conectar una interfaz con el mundo físico.
 
-[**Proyectos ↓**](#proyectos-destacados) · [**GitHub ↗**](https://github.com/El-Nava?tab=repositories) · [**LinkedIn ↗**](https://www.linkedin.com/in/jesus-m-nava-c-a19a27271)
+[Explorar repositorios](https://github.com/El-Nava?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/jesus-m-nava-c-a19a27271) · [Correo](mailto:j.navaa15@gmail.com)
 
-## Proyectos destacados
+## Proyectos
 
-### [Calculadora web](https://github.com/El-Nava/CalculadoraWeb)
+[![Calculadora web · Calculadora para navegador en ASP.NET](assets/profile/web.svg)](https://github.com/El-Nava/CalculadoraWeb)
 
-Una calculadora para el navegador, desarrollada con ASP.NET.
+[![Medición de objetos · Estimación de dimensiones con ArUco](assets/profile/medicion.svg)](https://github.com/El-Nava/Deteccion-de-objetos)
 
-### Visión artificial
+[![Visión con Arduino · Control de LEDs mediante visión artificial](assets/profile/arduino.svg)](https://github.com/El-Nava/Vision-artificil-arduino)
 
-[![Control con Arduino · Visión artificial para encender LEDs](assets/projects/arduino.svg)](https://github.com/El-Nava/Vision-artificil-arduino)
-
-[![Medición de objetos · Dimensiones estimadas con marcadores ArUco](assets/projects/aruco.svg)](https://github.com/El-Nava/Deteccion-de-objetos)
-
-### Más proyectos
-
-[**Calculadora de escritorio**](https://github.com/El-Nava/Calculadora) · C# y .NET
-
-## Contacto
-
-[Correo](mailto:j.navaa15@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jesus-m-nava-c-a19a27271) · [Instagram](https://www.instagram.com/jnava.15)
+[Calculadora de escritorio en C#](https://github.com/El-Nava/Calculadora) · [Instagram](https://www.instagram.com/jnava.15)
