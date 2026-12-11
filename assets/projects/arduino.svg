@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="212" viewBox="0 0 960 212" role="img" aria-labelledby="title">
+  <title id="title">Control con Arduino</title>
+  <defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#9cafff" stroke-opacity=".25"/></pattern><clipPath id="frame"><rect width="960" height="212" rx="18"/></clipPath></defs>
+  <style>
+    .led { animation: light 3s ease-in-out 5; }
+    @keyframes light { 50% { opacity: .30; } }
+    @media (prefers-reduced-motion: reduce) { .led { animation: none; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="212" fill="#ff9f68"/>
+    <path d="M616 0h344v212H570z" fill="#171743"/>
+    <path d="M616 0h344v212H570z" fill="url(#grid)"/>
+    <g fill="#191838">
+      <text x="36" y="55" font-family="ui-monospace, Consolas, monospace" font-size="21" letter-spacing="1.5">PYTHON / ARDUINO</text>
+      <text x="36" y="112" font-family="system-ui, Segoe UI, sans-serif" font-size="48" font-weight="800">Control con Arduino</text>
+      <text x="38" y="154" font-family="system-ui, Segoe UI, sans-serif" font-size="25">Visión artificial para encender LEDs</text>
+    </g>
+    <g transform="translate(652 44)">
+      <rect width="191" height="124" rx="13" fill="#2748b8" stroke="#c4ceff" stroke-width="2"/>
+      <path d="M0 40h24v44H0z" fill="#c4ceff"/>
+      <rect x="57" y="37" width="49" height="51" rx="5" fill="#151942" stroke="#a4b5ff"/>
+      <path d="M108 61h23l16-24h16m-55 34h34l20 24m-115-76h117m-117 85h85" stroke="#adbfff" stroke-width="2" fill="none"/>
+      <circle class="led" cx="164" cy="37" r="8" fill="#ffad73"/>
+      <circle cx="163" cy="95" r="5" fill="#b7c9ff"/>
+    </g>
+    <path d="M888 121l24-24m-20 0h20v20" stroke="#fff1de" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+</svg>

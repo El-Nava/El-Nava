@@ -7,7 +7,7 @@ from xml.etree import ElementTree
 
 
 ROOT = Path(__file__).resolve().parents[1]
-INLINE_LINK = re.compile(r"(!?)\[([^\]\n]*)\]\(([^\s)]+)\)")
+INLINE_LINK = re.compile(r"(!?)\[([^\[\]\n]*)\]\(([^\s)]+)\)")
 SVG_TAG = "{http://www.w3.org/2000/svg}svg"
 
 

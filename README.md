@@ -1,30 +1,20 @@
-![Jesús Nava · El-Nava · Ingeniería en sistemas, automatización y visión artificial](assets/sections/hero.svg)
+![Jesús Nava · Ingeniero en sistemas · Automatización y visión artificial](assets/sections/hero.svg)
 
-Conecto software y hardware para resolver problemas concretos. Mis proyectos públicos van desde encender LEDs con visión artificial hasta medir objetos con marcadores ArUco.
+Trabajo en la intersección entre el software y el mundo físico. Aquí puedes explorar dos formas en que uso visión artificial con hardware.
 
-[**Explorar proyectos**](#proyectos-destacados) · [**LinkedIn**](https://www.linkedin.com/in/jesus-m-nava-c-a19a27271) · [**Correo**](mailto:j.navaa15@gmail.com)
+[**Proyectos ↓**](#proyectos-destacados) · [**GitHub ↗**](https://github.com/El-Nava?tab=repositories) · [**LinkedIn ↗**](https://www.linkedin.com/in/jesus-m-nava-c-a19a27271)
 
 ## Proyectos destacados
 
-![Visión artificial aplicada · Una cámara para medir y controlar](assets/sections/vision.svg)
+[![Control con Arduino · Visión artificial para encender LEDs](assets/projects/arduino.svg)](https://github.com/El-Nava/Vision-artificil-arduino)
 
-### [Visión artificial con Arduino ↗](https://github.com/El-Nava/Vision-artificil-arduino)
-
-Un prototipo que usa visión artificial para encender LEDs con Arduino.  
-`Python` `Arduino`
-
-### [Medición de objetos ↗](https://github.com/El-Nava/Deteccion-de-objetos)
-
-Un programa que usa marcadores ArUco como referencia para estimar dimensiones de objetos en una imagen.  
-`Python` `ArUco`
+[![Medición de objetos · Dimensiones estimadas con marcadores ArUco](assets/projects/aruco.svg)](https://github.com/El-Nava/Deteccion-de-objetos)
 
 ### Más proyectos
 
-- [**Calculadora de escritorio**](https://github.com/El-Nava/Calculadora) · C# y .NET
-- [**Calculadora web**](https://github.com/El-Nava/CalculadoraWeb) · ASP.NET
-
-[Ver todos mis repositorios →](https://github.com/El-Nava?tab=repositories)
+[**Calculadora de escritorio**](https://github.com/El-Nava/Calculadora) · C# y .NET  
+[**Calculadora web**](https://github.com/El-Nava/CalculadoraWeb) · ASP.NET
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/jesus-m-nava-c-a19a27271) · [Correo](mailto:j.navaa15@gmail.com) · [Instagram](https://www.instagram.com/jnava.15)
+[Correo](mailto:j.navaa15@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jesus-m-nava-c-a19a27271) · [Instagram](https://www.instagram.com/jnava.15)
