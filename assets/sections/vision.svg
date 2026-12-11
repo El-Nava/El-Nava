@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="168" viewBox="0 0 960 168" role="img" aria-labelledby="title">
+  <title id="title">Visión artificial aplicada</title>
+  <defs>
+    <linearGradient id="bg">
+      <stop stop-color="#161731"/>
+      <stop offset="1" stop-color="#123236"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .scan { animation: sweep 4s ease-in-out 3; }
+    @keyframes sweep { 50% { transform: translateY(66px); } }
+    @media (prefers-reduced-motion: reduce) { .scan { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="958" height="166" rx="17" fill="url(#bg)" stroke="#4e4775" stroke-width="2"/>
+  <g font-family="system-ui, Segoe UI, sans-serif">
+    <text x="39" y="76" fill="#f8f6ff" font-size="43" font-weight="700">Visión artificial aplicada</text>
+    <text x="42" y="118" fill="#a0f5e4" font-size="25">Una cámara para medir y controlar</text>
+  </g>
+  <g fill="none" stroke="#76ffe0" stroke-width="2">
+    <path d="M734 63V42h22m78 0h22v21m0 42v21h-22m-78 0h-22v-21"/>
+    <path class="scan" d="M740 51h110" stroke-opacity=".72"/>
+    <rect x="777" y="66" width="36" height="36" stroke="#b5a6ff"/>
+    <path d="M787 76h7v7h-7zm10 10h7v7h-7z" fill="#b5a6ff" stroke="none"/>
+    <path d="M887 84h20m-10-10v20" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

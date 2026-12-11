@@ -1,24 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="224" viewBox="0 0 960 224" role="img" aria-labelledby="title">
-  <title id="title">Circuito electrónico</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="352" viewBox="0 0 960 352" role="img" aria-labelledby="title">
+  <title id="title">Jesús Nava · Ingeniería en sistemas</title>
   <defs>
-    <linearGradient id="background" x2="1" y2="1">
-      <stop stop-color="#0b1428"/>
-      <stop offset="1" stop-color="#123847"/>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#0b1021"/>
+      <stop offset="1" stop-color="#171830"/>
     </linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" fill="none" stroke="#93c5fd" stroke-opacity=".16"/>
+    <radialGradient id="glow">
+      <stop stop-color="#6d5dfa" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#6d5dfa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#b5a6ff"/>
+      <stop offset="1" stop-color="#76ffe0"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#b5a6ff" stroke-opacity=".12"/>
     </pattern>
   </defs>
-  <rect width="960" height="224" rx="16" fill="url(#background)"/>
-  <rect width="960" height="224" rx="16" fill="url(#grid)"/>
-  <g fill="none" stroke="#70e2dc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M440 88H341l-44-44H148M440 112H232l-24 24H92M440 136H352l-44 44H196"/>
-    <path d="M520 88h88l44-44h112M520 112h208l24 24h116M520 136h99l44 44h149"/>
+  <style>
+    .signal { stroke-dasharray: 6 170; animation: flow 9s linear 2; }
+    .orbit { transform-origin: 759px 177px; animation: turn 9s linear 2; }
+    .pulse { animation: pulse 3s ease-in-out 6; }
+    @keyframes flow { to { stroke-dashoffset: -176; } }
+    @keyframes turn { to { transform: rotate(360deg); } }
+    @keyframes pulse { 50% { opacity: .35; } }
+    @media (prefers-reduced-motion: reduce) {
+      .signal, .orbit, .pulse { animation: none; }
+    }
+  </style>
+  <rect x="1" y="1" width="958" height="350" rx="23" fill="url(#bg)" stroke="#4e4775" stroke-width="2"/>
+  <ellipse cx="748" cy="174" rx="208" ry="172" fill="url(#glow)"/>
+  <rect x="568" y="24" width="362" height="304" fill="url(#grid)"/>
+  <path d="M52 59h40M52 294h100" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="52" y="111" fill="#b5a6ff" font-size="23" letter-spacing="2">GITHUB / EL-NAVA</text>
+    <text x="52" y="252" fill="#76ffe0" font-size="22">AUTOMATIZACIÓN · VISIÓN ARTIFICIAL</text>
   </g>
-  <g fill="#0e2335" stroke="#70e2dc" stroke-width="3">
-    <circle cx="148" cy="44" r="6"/><circle cx="92" cy="136" r="6"/><circle cx="196" cy="180" r="6"/>
-    <circle cx="764" cy="44" r="6"/><circle cx="868" cy="136" r="6"/><circle cx="812" cy="180" r="6"/>
-    <rect x="440" y="72" width="80" height="80" rx="12"/>
+  <g font-family="system-ui, Segoe UI, sans-serif">
+    <text x="47" y="184" fill="#f8f6ff" font-size="78" font-weight="750" letter-spacing="-3">Jesús Nava</text>
+    <text x="52" y="218" fill="#d6d2ec" font-size="28">Ingeniería en sistemas</text>
   </g>
-  <path d="m466 112 10 10 18-20" fill="none" stroke="#b9fff1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="none" stroke="#7466bd" stroke-width="2">
+    <path d="M580 115h48l34 34h50m95 55h54l31 31h26M591 248h43l61-61h18m94-38h45l34-34h32"/>
+    <circle cx="759" cy="177" r="116" stroke-dasharray="2 8"/>
+    <circle cx="759" cy="177" r="94" stroke-opacity=".65"/>
+  </g>
+  <g class="signal" fill="none" stroke="#76ffe0" stroke-width="3" stroke-linecap="round">
+    <path d="M580 115h48l34 34h50M807 204h54l31 31h26M591 248h43l61-61h18M807 149h45l34-34h32"/>
+  </g>
+  <g class="orbit">
+    <circle cx="759" cy="83" r="5" fill="#76ffe0"/>
+    <circle cx="759" cy="271" r="4" fill="#b5a6ff"/>
+  </g>
+  <rect x="712" y="130" width="94" height="94" rx="17" fill="#161c36" stroke="url(#accent)" stroke-width="2"/>
+  <g class="pulse" fill="none" stroke="#76ffe0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m744 163-13 14 13 14m30-28 13 14-13 14m-10-33-10 38"/>
+  </g>
 </svg>
