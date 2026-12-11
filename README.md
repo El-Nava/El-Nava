@@ -1,4 +1,4 @@
-![Jesús Nava · Ingeniero en sistemas · Automatización y visión artificial](assets/sections/hero.svg)
+![Jesús Nava · Ingeniero en sistemas · Automatización y visión artificial](assets/sections/portada.svg)
 
 Trabajo en la intersección entre el software y el mundo físico. Aquí puedes explorar dos formas en que uso visión artificial con hardware.
 
